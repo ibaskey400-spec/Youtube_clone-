@@ -1,0 +1,108 @@
+.header-bar{
+    height: 60px;
+    display: flex;
+    align-items: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom: 1px solid rgb(174, 174, 174);
+    z-index: 1000;
+}
+.left-section{
+    display:flex;
+    align-items: center;
+    padding-bottom: 5px;
+}
+.hamburger-logo{
+    height: 27px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+.youtube-logo{
+    height: 25px;
+    cursor: pointer;
+}
+.middle-section{
+    flex: 1;
+    margin-left: 60px;
+    margin-right: 40px;
+    max-width: 600px;
+    align-items: center;
+    display: flex;
+}
+.search-box{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.search-input{
+    font-size: 20px;
+    padding-left: 5px;
+    flex: 1;
+    border: 1px solid rgb(174, 174, 174);
+    border-radius: 2px;
+    height: 36px;
+    box-shadow: inset 1px 2px 3px rgb(0,0,0,0.05);
+}
+.search-button{
+    height: 39px;
+    width: 55px;
+    margin-right: 20px;
+    border: 0.5px solid rgb(174, 174, 174);
+    opacity: 0.6;
+    margin-left: -1px;
+}
+.search-img{
+    height: 25px;
+    cursor: pointer;
+}
+.voice-search-button{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px gray;
+    cursor: pointer;
+}
+.right-section{
+    width: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+.upload-logo{
+    height: 30px;
+    cursor: pointer;
+}
+.apps-logo{
+    height: 30px;
+    cursor: pointer;
+}
+.notification-icon{
+    height: 30px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+.profile-pic{
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.notification-icon-container{
+    position: relative;
+}
+.notification-count{
+    position: absolute;
+    background-color: rgb(181, 10, 10);
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px 2px 6px;
+    font-size: 12px;
+    top: 0px;
+    right: 15px;
+}
